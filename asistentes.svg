@@ -32,4 +32,12 @@
 <rect x="752" y="231" width="111.00" height="10" rx="5" fill="#273248"/>
 <rect x="752" y="231" width="111.00" height="10" rx="5" fill="url(#ink)"/>
 <text x="926" y="244" font-size="20" fill="#f6f8ff" font-weight="500" text-anchor="end">10</text>
+<style>@media (prefers-reduced-motion:no-preference){.halo{animation:ripple 3.6s ease-out infinite}}@keyframes ripple{0%{opacity:.8;r:5px} 55%,100%{opacity:0;r:16px}}</style>
+<path d="M830 34H922" stroke="#159fbe" stroke-width="2"/>
+<circle cx="830" cy="34" r="5" fill="#54ebbb"/>
+<circle class="halo" cx="830" cy="34" r="8" fill="none" stroke="#54ebbb" opacity=".3" style="animation-delay:0.00s"/>
+<circle cx="876" cy="34" r="5" fill="#54ebbb"/>
+<circle class="halo" cx="876" cy="34" r="8" fill="none" stroke="#54ebbb" opacity=".3" style="animation-delay:0.42s"/>
+<circle cx="922" cy="34" r="5" fill="#54ebbb"/>
+<circle class="halo" cx="922" cy="34" r="8" fill="none" stroke="#54ebbb" opacity=".3" style="animation-delay:0.84s"/>
 </svg>
