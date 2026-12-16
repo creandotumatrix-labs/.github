@@ -4,6 +4,10 @@ El [script de Python](profile.py) consulta la API GraphQL de GitHub. El resumen 
 
 GitHub Actions publica las gráficas a diario en la rama `profile-graphics`. Si falla la consulta, se conserva la última versión. Para generar las imágenes localmente, inicia sesión con GitHub CLI y ejecuta los comandos siguientes desde la raíz del repositorio.
 
+Python combina las ilustraciones animadas del repositorio con las tablas de datos de GitHub. Si activas la opción de reducir el movimiento, las gráficas siguen visibles sin animación.
+
+Python combines the repository’s animated SVG illustrations with the live project tables. Motion is decorative. Counts and bar lengths stay fixed between refreshes. With reduced motion enabled, the illustrations and charts remain visible as still images.
+
 [The Python renderer](profile.py) reads GitHub GraphQL through the authenticated GitHub CLI. It uses only the Python standard library. From the repository root, run the offline tests and then render with live data.
 
 ```sh
