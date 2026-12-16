@@ -1,14 +1,14 @@
 <div align="center">
 
-![Creando Tu Matrix Labs — Repositorios públicos, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/overview.svg?v=3)
+![Creando Tu Matrix Labs — Repositorios públicos, estrellas, forks y commits públicos y privados filtrados en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/overview.svg?v=4)
 
-Cada día, [GitHub Actions](https://github.com/creandotumatrix-labs/.github/blob/main/.github/workflows/profile.yml) ejecuta [un script de Python de este repositorio](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/profile.py) que consulta datos públicos en la API GraphQL de GitHub y genera las gráficas SVG animadas. Las demos muestran grabaciones de los productos en uso.
+Cada día, [GitHub Actions](https://github.com/creandotumatrix-labs/.github/blob/main/.github/workflows/profile.yml) ejecuta [un script de Python de este repositorio](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/profile.py) que combina datos públicos de GitHub con conteos filtrados de commits para generar las gráficas animadas. Las demos muestran grabaciones de los productos en uso.
 
-*Every day, [GitHub Actions](https://github.com/creandotumatrix-labs/.github/blob/main/.github/workflows/profile.yml) runs [a Python script in this repository](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/profile.py) that fetches public data from GitHub’s GraphQL API and builds the animated SVGs. The embedded demos are recordings of actual runs.*
+*Every day, [GitHub Actions](https://github.com/creandotumatrix-labs/.github/blob/main/.github/workflows/profile.yml) runs [a Python script in this repository](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/profile.py) that combines public GitHub data with filtered commit counts to build the animated charts. The embedded demos are recordings of actual runs.*
 
-El [resumen](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/README.md) incluye los repositorios públicos de @creandotumatrix-labs, sin contar forks. Los commits abarcan los últimos 90 días e incluyen a todos los colaboradores de la rama predeterminada de cada repositorio.
+El [resumen](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/README.md) muestra los **commits de los últimos 90 días** de todos los colaboradores en las ramas predeterminadas de los repositorios públicos y privados de @creandotumatrix-labs. Excluimos los forks, los bots conocidos y las actualizaciones automáticas recurrentes. Las demás métricas y las tablas por proyecto solo incluyen repositorios públicos.
 
-*The [overview](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/README.md) counts public repositories owned by @creandotumatrix-labs, excluding forks. Commit totals cover all contributors on default branches over the last 90 days.*
+*The [overview](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/README.md) shows **90 days of commits** from all contributors on the default branches of @creandotumatrix-labs’s public and private repositories. We exclude forks, known bots and recurring automated updates. All other metrics and project rows cover public repositories only.*
 
 </div>
 
@@ -88,7 +88,7 @@ Nuestra plataforma inmobiliaria insignia — en producción, bilingüe y hecha p
 Suite de agentes por WhatsApp para LATAM, en desarrollo activo.
 *WhatsApp agent suite for LATAM, in active development.*
 
-![Asistentes CTM — Versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/asistentes.svg?v=3)
+![Asistentes CTM — Versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/asistentes.svg?v=4)
 
 | Producto | Propósito | Demo |
 |---|---|---|
@@ -111,7 +111,7 @@ Suite de agentes por WhatsApp para LATAM, en desarrollo activo.
 
 ## El stack Turbo-Rig — herramienta DevOps para agentes de código con IA
 
-![Turbo Rig — ciclo de revisión animado, versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/rig.svg?v=3)
+![Turbo Rig — ciclo de revisión animado, versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/rig.svg?v=4)
 
 [Diagrama de Turbo Rig / Turbo Rig diagram](https://github.com/creandotumatrix-labs/.github/blob/main/profile/turbo-rig-stack.svg)
 
@@ -131,7 +131,7 @@ Suite de agentes por WhatsApp para LATAM, en desarrollo activo.
 
 ## El stack Turbo-Flow — herramienta de desarrollo para código escrito por IA
 
-![Turbo Flow — flujo de revisión animado, versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/flow.svg?v=3)
+![Turbo Flow — flujo de revisión animado, versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/flow.svg?v=4)
 
 [Diagrama de Turbo Flow / Turbo Flow diagram](https://github.com/creandotumatrix-labs/.github/blob/main/profile/turbo-flow-stack.svg)
 
