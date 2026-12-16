@@ -2,9 +2,13 @@
 
 ![Creando Tu Matrix Labs — Repositorios públicos, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/overview.svg)
 
-Repositorios públicos propios, sin forks. Commits de todos los colaboradores en la rama predeterminada durante los últimos 90 días. [Datos y actualización diaria](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/README.md).
+Cada día, [GitHub Actions](https://github.com/creandotumatrix-labs/.github/blob/main/.github/workflows/profile.yml) ejecuta [un script de Python de este repositorio](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/profile.py) que consulta datos públicos en la API GraphQL de GitHub y genera todas las gráficas de esta página en formato SVG.
 
-*Owned public repositories, excluding forks. Commits include all contributors on default branches over the last 90 days.*
+*Every day, [GitHub Actions](https://github.com/creandotumatrix-labs/.github/blob/main/.github/workflows/profile.yml) runs [a Python script in this repository](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/profile.py) that fetches public data from GitHub’s GraphQL API and generates every graphic on this page as an SVG.*
+
+El [resumen](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/README.md) incluye los repositorios públicos de @creandotumatrix-labs, sin contar forks. Los commits abarcan los últimos 90 días e incluyen a todos los colaboradores de la rama predeterminada de cada repositorio.
+
+*The [overview](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/README.md) counts public repositories owned by @creandotumatrix-labs, excluding forks. Commit totals cover all contributors on default branches over the last 90 days.*
 
 </div>
 
