@@ -109,7 +109,7 @@ Suite de agentes por WhatsApp para LATAM, en desarrollo activo.
 
 ## El stack Turbo-Rig — herramienta DevOps para agentes de código con IA
 
-![Turbo Rig — Versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/rig.svg)
+![Turbo Rig — ciclo de revisión animado, versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/rig.svg)
 
 [Diagrama de Turbo Rig / Turbo Rig diagram](https://github.com/creandotumatrix-labs/.github/blob/main/profile/turbo-rig-stack.svg)
 
@@ -129,7 +129,7 @@ Suite de agentes por WhatsApp para LATAM, en desarrollo activo.
 
 ## El stack Turbo-Flow — herramienta de desarrollo para código escrito por IA
 
-![Turbo Flow — Versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/flow.svg)
+![Turbo Flow — flujo de revisión animado, versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/flow.svg)
 
 [Diagrama de Turbo Flow / Turbo Flow diagram](https://github.com/creandotumatrix-labs/.github/blob/main/profile/turbo-flow-stack.svg)
 
