@@ -18,6 +18,16 @@ def response(name="example", more=False, **changes):
     return json.dumps({"data": {"repositoryOwner": {"repositories": page}}})
 
 
+# Only these original demo recordings may be embedded alongside generated artwork.
+RECORDINGS = [
+    "creandotumatrix-labs/.github/main/profile/demos/ancuria-demo.gif",
+    "creandotumatrix-labs/asistente-pedidos/main/asistente-pedidos-demo-v2.gif",
+    "creandotumatrix-labs/asistente-de-tienda/main/asistente-de-tienda-demo.gif",
+    "creandotumatrix-labs/.github/main/profile/demos/turbo-flow-demo.gif",
+    "creandotumatrix-labs/.github/main/profile/demos/turbo-flow-wizard-demo.gif",
+]
+
+
 class ProfileTests(unittest.TestCase):
     @patch("subprocess.check_output")
     def test_pagination_and_empty_repo(self, gh):
@@ -47,7 +57,7 @@ class ProfileTests(unittest.TestCase):
         row["latestRelease"]["isDraft"] = True
         self.assertNotIn("&lt;x", p.panel("A", [row]))
 
-    def test_every_embed_is_generated(self):
+    def test_all_embeds_are_generated_or_recorded_demos(self):
         keys = {key for _, projects in p.PANELS.values() for key in projects}
         def mock_repos(owner, since):
             for key in keys | {p.PROFILE}:
@@ -62,7 +72,12 @@ class ProfileTests(unittest.TestCase):
         self.assertEqual(readme.count("!["), len(sources))
         self.assertNotRegex(readme.lower(), r"<\s*(?:img|picture|source|svg)\b|shields\.io")
         prefix = f"https://raw.githubusercontent.com/{p.PROFILE}/profile-graphics/"
-        self.assertCountEqual(sources, [prefix + k + ".svg" for k in images])
+        generated = [prefix + k + ".svg?v=3" for k in images]
+        demos = ["https://raw.githubusercontent.com/" + path for path in RECORDINGS]
+        self.assertCountEqual(sources, generated + demos)
+        self.assertIn("@keyframes tide", images["overview"])
+        self.assertIn("<animateTransform", images["overview"])
+        self.assertIn('class="still"', images["overview"])
         for slug, image in images.items():
             root = ET.fromstring(image)
             ids = [node.get("id") for node in root.iter() if node.get("id")]
