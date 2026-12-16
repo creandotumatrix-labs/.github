@@ -1,10 +1,10 @@
 <div align="center">
 
-![Creando Tu Matrix Labs — Repositorios públicos, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/overview.svg)
+![Creando Tu Matrix Labs — Repositorios públicos, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/overview.svg?v=3)
 
-Cada día, [GitHub Actions](https://github.com/creandotumatrix-labs/.github/blob/main/.github/workflows/profile.yml) ejecuta [un script de Python de este repositorio](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/profile.py) que consulta datos públicos en la API GraphQL de GitHub y genera todas las gráficas de esta página en formato SVG.
+Cada día, [GitHub Actions](https://github.com/creandotumatrix-labs/.github/blob/main/.github/workflows/profile.yml) ejecuta [un script de Python de este repositorio](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/profile.py) que consulta datos públicos en la API GraphQL de GitHub y genera las gráficas SVG animadas. Las demos muestran grabaciones de los productos en uso.
 
-*Every day, [GitHub Actions](https://github.com/creandotumatrix-labs/.github/blob/main/.github/workflows/profile.yml) runs [a Python script in this repository](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/profile.py) that fetches public data from GitHub’s GraphQL API and generates every graphic on this page as an SVG.*
+*Every day, [GitHub Actions](https://github.com/creandotumatrix-labs/.github/blob/main/.github/workflows/profile.yml) runs [a Python script in this repository](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/profile.py) that fetches public data from GitHub’s GraphQL API and builds the animated SVGs. The embedded demos are recordings of actual runs.*
 
 El [resumen](https://github.com/creandotumatrix-labs/.github/blob/main/scripts/README.md) incluye los repositorios públicos de @creandotumatrix-labs, sin contar forks. Los commits abarcan los últimos 90 días e incluyen a todos los colaboradores de la rama predeterminada de cada repositorio.
 
@@ -73,7 +73,7 @@ Nuestra plataforma inmobiliaria insignia — en producción, bilingüe y hecha p
 
 <div align="center">
 
-[Ver el recorrido / Watch the walkthrough](https://raw.githubusercontent.com/creandotumatrix-labs/.github/main/profile/demos/ancuria-demo.gif)
+![Ver el recorrido / Watch the walkthrough](https://raw.githubusercontent.com/creandotumatrix-labs/.github/main/profile/demos/ancuria-demo.gif)
 
 *Ancuria — un usuario nuevo en el producto en vivo: inicio de sesión, detalle de propiedad, Inteligencia de Mercado, cotizador RADAR de planes de pago.*
 
@@ -88,7 +88,7 @@ Nuestra plataforma inmobiliaria insignia — en producción, bilingüe y hecha p
 Suite de agentes por WhatsApp para LATAM, en desarrollo activo.
 *WhatsApp agent suite for LATAM, in active development.*
 
-![Asistentes CTM — Versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/asistentes.svg)
+![Asistentes CTM — Versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/asistentes.svg?v=3)
 
 | Producto | Propósito | Demo |
 |---|---|---|
@@ -103,13 +103,15 @@ Suite de agentes por WhatsApp para LATAM, en desarrollo activo.
 
 ### En acción / In motion
 
-[Pedidos por WhatsApp / WhatsApp orders](https://raw.githubusercontent.com/creandotumatrix-labs/asistente-pedidos/main/asistente-pedidos-demo-v2.gif) · [Catálogo y pago / Catalog and checkout](https://raw.githubusercontent.com/creandotumatrix-labs/asistente-de-tienda/main/asistente-de-tienda-demo.gif)
+| ![Pedidos por WhatsApp / WhatsApp orders](https://raw.githubusercontent.com/creandotumatrix-labs/asistente-pedidos/main/asistente-pedidos-demo-v2.gif) | ![Catálogo y pago / Catalog and checkout](https://raw.githubusercontent.com/creandotumatrix-labs/asistente-de-tienda/main/asistente-de-tienda-demo.gif) |
+|:---:|:---:|
+| [Pedidos por WhatsApp / WhatsApp orders](https://raw.githubusercontent.com/creandotumatrix-labs/asistente-pedidos/main/asistente-pedidos-demo-v2.gif) | [Catálogo y pago / Catalog and checkout](https://raw.githubusercontent.com/creandotumatrix-labs/asistente-de-tienda/main/asistente-de-tienda-demo.gif) |
 
 ---
 
 ## El stack Turbo-Rig — herramienta DevOps para agentes de código con IA
 
-![Turbo Rig — ciclo de revisión animado, versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/rig.svg)
+![Turbo Rig — ciclo de revisión animado, versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/rig.svg?v=3)
 
 [Diagrama de Turbo Rig / Turbo Rig diagram](https://github.com/creandotumatrix-labs/.github/blob/main/profile/turbo-rig-stack.svg)
 
@@ -129,7 +131,7 @@ Suite de agentes por WhatsApp para LATAM, en desarrollo activo.
 
 ## El stack Turbo-Flow — herramienta de desarrollo para código escrito por IA
 
-![Turbo Flow — flujo de revisión animado, versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/flow.svg)
+![Turbo Flow — flujo de revisión animado, versiones, estrellas, forks y commits en 90 días](https://raw.githubusercontent.com/creandotumatrix-labs/.github/profile-graphics/flow.svg?v=3)
 
 [Diagrama de Turbo Flow / Turbo Flow diagram](https://github.com/creandotumatrix-labs/.github/blob/main/profile/turbo-flow-stack.svg)
 
@@ -145,7 +147,9 @@ Una **herramienta de desarrollo**: la capa de reglas para código escrito por IA
 
 ### En acción / In motion
 
-[Instalación de Turbo Flow / Installation](https://raw.githubusercontent.com/creandotumatrix-labs/.github/main/profile/demos/turbo-flow-demo.gif) · [Generador de CLAUDE.md / Wizard](https://raw.githubusercontent.com/creandotumatrix-labs/.github/main/profile/demos/turbo-flow-wizard-demo.gif)
+| ![Instalación de Turbo Flow / Installation](https://raw.githubusercontent.com/creandotumatrix-labs/.github/main/profile/demos/turbo-flow-demo.gif) | ![Generador de CLAUDE.md / Wizard](https://raw.githubusercontent.com/creandotumatrix-labs/.github/main/profile/demos/turbo-flow-wizard-demo.gif) |
+|:---:|:---:|
+| [Instalación de Turbo Flow / Installation](https://raw.githubusercontent.com/creandotumatrix-labs/.github/main/profile/demos/turbo-flow-demo.gif) | [Generador de CLAUDE.md / Wizard](https://raw.githubusercontent.com/creandotumatrix-labs/.github/main/profile/demos/turbo-flow-wizard-demo.gif) |
 
 ---
 
